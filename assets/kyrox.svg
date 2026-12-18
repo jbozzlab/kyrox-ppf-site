@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 40" role="img" aria-label="Kyrox PPF">
+<path fill="#ff6827" d="M10 3h11l-9 34H1zM35 3h16L28 20l14 17H27L15 21z"/>
+<g transform="translate(53 8) skewX(-13)" fill="#fafafa">
+<path d="M0 0h6v9L16 0h8L11 12l13 12h-9l-9-9v9H0zM24 0h8l5 9 6-9h7L40 15v9h-6v-9z"/>
+<path fill-rule="evenodd" d="M52 0h16q8 0 8 8 0 6-6 7l7 9h-8l-6-8h-5v8h-6zM58 5v6h9q3 0 3-3t-3-3zM88 0h9q9 0 9 9v6q0 9-9 9h-9q-9 0-9-9V9q0-9 9-9M89 5q-4 0-4 4v6q0 4 4 4h7q4 0 4-4V9q0-4-4-4z"/>
+<path d="M106 0h8l6 8 6-8h8l-10 12 10 12h-8l-6-8-6 8h-8l10-12z"/>
+<path fill="#ff6827" fill-rule="evenodd" d="M138 10h7q5 0 5 5t-5 5h-3v4h-4zM142 13v4h3q2 0 2-2t-2-2zM152 10h7q5 0 5 5t-5 5h-3v4h-4zM156 13v4h3q2 0 2-2t-2-2zM166 10h10v3h-6v2h5v3h-5v6h-4z" transform="translate(0 2) scale(.96 .9)"/>
+</g></svg>
+

@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.local-data/
+*.log
+.DS_Store
+demo-data/
+_legacy-sqlite/

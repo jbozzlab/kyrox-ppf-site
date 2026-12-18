@@ -1,0 +1,10 @@
+node_modules
+.env
+.env.*
+!.env.example
+.git
+.local-data
+demo-data
+_legacy-sqlite
+test
+*.md
